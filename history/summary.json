@@ -27,17 +27,17 @@
     "url": "https://cognitiveatlas.org",
     "icon": "https://icons.duckduckgo.com/ip3/cognitiveatlas.org.ico",
     "slug": "cognitive-atlas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.66%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.60%",
     "uptimeYear": "99.13%",
     "time": 471,
-    "timeDay": 172,
-    "timeWeek": 358,
-    "timeMonth": 395,
-    "timeYear": 459,
+    "timeDay": 155,
+    "timeWeek": 331,
+    "timeMonth": 387,
+    "timeYear": 458,
     "dailyMinutesDown": {
       "2026-09-15": 240,
       "2026-09-22": 59,
@@ -45,7 +45,8 @@
       "2026-10-25": 1440,
       "2026-10-24": 1440,
       "2026-10-23": 230,
-      "2026-11-24": 177
+      "2026-11-24": 177,
+      "2026-12-23": 0
     }
   },
   {
