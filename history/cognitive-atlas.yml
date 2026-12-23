@@ -1,7 +1,7 @@
 url: https://cognitiveatlas.org
-status: up
-code: 200
-responseTime: 172
-lastUpdated: 2026-12-22T23:03:55.051Z
+status: down
+code: 500
+responseTime: 138
+lastUpdated: 2026-12-23T17:05:14.625Z
 startTime: 2022-01-13T18:06:57.000Z
 generator: Upptime <https://github.com/upptime/upptime>
